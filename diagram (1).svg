@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#F8FAFC"/>
+  <text x="450" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#111827">Repository Structure</text>
+
+  <rect x="330" y="85" width="240" height="65" rx="14" fill="#111827"/>
+  <text x="450" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">AWS-Assignments-and-Projects</text>
+
+  <path d="M450 150 L450 175 M170 175 L730 175 M170 175 L170 205 M450 175 L450 205 M730 175 L730 205" fill="none" stroke="#64748B" stroke-width="3"/>
+
+  <rect x="70" y="205" width="200" height="58" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="170" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1D4ED8">assignments/</text>
+
+  <rect x="350" y="205" width="200" height="58" rx="12" fill="#FFF7ED" stroke="#F59E0B" stroke-width="2"/>
+  <text x="450" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#9A3412">projects/</text>
+
+  <rect x="630" y="205" width="200" height="58" rx="12" fill="#F0FDF4" stroke="#22C55E" stroke-width="2"/>
+  <text x="730" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#15803D">Root files</text>
+
+  <g font-family="Arial, sans-serif" font-size="14" fill="#334155">
+    <rect x="45" y="290" width="250" height="155" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="65" y="320">Module 2: EC2, EBS, EFS</text>
+    <text x="65" y="348">Module 3: IAM, CloudWatch</text>
+    <text x="65" y="376">Module 4: ELB, Route 53</text>
+    <text x="65" y="404">Module 5: VPC</text>
+    <text x="65" y="432">Module 6: S3</text>
+
+    <rect x="325" y="290" width="250" height="155" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="345" y="320">Project 1: Multi-Tier Website</text>
+    <text x="345" y="348">Project 2: SNS Healthcare</text>
+    <text x="345" y="376" fill="#64748B">README.md per project</text>
+
+    <rect x="605" y="290" width="250" height="155" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="625" y="320">README.md</text>
+    <text x="625" y="348">notes.md</text>
+    <text x="625" y="376">diagram.svg</text>
+    <text x="625" y="404">diagram (1).svg</text>
+  </g>
+
+  <path d="M170 263 L170 290 M450 263 L450 290 M730 263 L730 290" fill="none" stroke="#94A3B8" stroke-width="2"/>
+</svg>

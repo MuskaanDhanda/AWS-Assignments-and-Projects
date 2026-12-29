@@ -27,7 +27,9 @@ This repository documents hands-on AWS work completed during my cloud training w
 
 The repository covers AWS services across compute, storage, networking, security, databases, monitoring, and application delivery.
 
-<!-- Add the architecture diagram SVG here when the supplied asset is available. -->
+<p align="center">
+  <img src="diagram.svg" alt="AWS repository architecture diagram" width="900">
+</p>
 
 ## Assignments
 | # | Module | Key Topics | Documentation |
@@ -44,6 +46,7 @@ The repository covers AWS services across compute, storage, networking, security
 | # | Project | Key Topics | Documentation |
 |---:|---|---|---|
 | 1 | [Deploying a Multi-Tier Website Using AWS EC2](projects/Project-01-Multi-Tier-Website/README.md) | RDS (MySQL), EC2, PHP, load balancing, Auto Scaling | [View project](projects/Project-01-Multi-Tier-Website/README.md) |
+| 2 | [Publishing Amazon SNS Messages Privately](projects/Project-02-Publishing%20Amazon%20SNS%20Messages%20Privately(Industry%3A%20Healthcare/README.md) | Amazon SNS, healthcare industry, private message publishing | [View project](projects/Project-02-Publishing%20Amazon%20SNS%20Messages%20Privately(Industry%3A%20Healthcare/README.md) |
 
 ## Repository Structure
 
@@ -61,12 +64,17 @@ AWS-Assignments-and-Projects/
 │   └── README.md
 ├── projects/
 │   ├── Project-01-Multi-Tier-Website/
+│   ├── Project-02-Publishing Amazon SNS Messages Privately(Industry: Healthcare/
 │   └── README.md
+├── diagram.svg
+├── diagram (1).svg
 ├── notes.md
 └── README.md
 ```
 
-<!-- Add the repository structure diagram SVG here when the supplied asset is available. -->
+<p align="center">
+  <img src="diagram%20(1).svg" alt="Repository structure diagram" width="900">
+</p>
 
 ## Notes
 
